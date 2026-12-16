@@ -26,7 +26,7 @@
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
 import type { AddressInfo } from 'node:net';
 
-import { backoff, Client, type ClientOptions } from '../src/index.js';
+import { backoff, Client, type ClientOptions } from './index.js';
 
 export const LIST_UPTIME_TESTS = {
   data: [

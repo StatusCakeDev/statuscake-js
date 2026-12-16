@@ -25,8 +25,8 @@
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { Basic, Bearer } from '../src/credentials.js';
-import { OK, TestServer } from './helpers.js';
+import { Basic, Bearer } from './credentials.js';
+import { OK, TestServer } from './helpers.test.js';
 
 describe('Bearer', () => {
   it('sets a token', async () => {

@@ -25,8 +25,8 @@
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { Group, LimiterFunc, TokenBucket, sleep } from '../src/throttle.js';
-import { TestServer } from './helpers.js';
+import { Group, LimiterFunc, TokenBucket, sleep } from './throttle.js';
+import { TestServer } from './helpers.test.js';
 
 describe('LimiterFunc', () => {
   it('calls the function', async () => {

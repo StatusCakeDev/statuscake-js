@@ -27,7 +27,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { TestServer } from './helpers.js';
+import { TestServer } from './helpers.test.js';
 
 interface Scenario {
   name: string;
@@ -39,7 +39,7 @@ interface Scenario {
 // The fixtures are shared by every SDK. They describe the exact request each
 // operation must send, and were recorded from the Go SDK.
 const SCENARIOS: Scenario[] = JSON.parse(
-  readFileSync(fileURLToPath(new URL('./fixtures/wire.json', import.meta.url)), 'utf8'),
+  readFileSync(fileURLToPath(new URL('./testdata/wire.json', import.meta.url)), 'utf8'),
 );
 
 const camel = (name: string) => name.replace(/_([a-z0-9])/g, (_, c: string) => c.toUpperCase());

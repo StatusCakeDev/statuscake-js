@@ -26,8 +26,8 @@
 import { createServer } from 'node:net';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { Client, FetchError, ResponseError, RetriesExceededError, backoff, throttle } from '../src/index.js';
-import { OK, TestServer } from './helpers.js';
+import { Client, FetchError, ResponseError, RetriesExceededError, backoff, throttle } from './index.js';
+import { OK, TestServer } from './helpers.test.js';
 
 const RATE_LIMITED = { status: 429, body: { message: 'rate limited' } };
 
