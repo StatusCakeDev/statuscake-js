@@ -25,7 +25,7 @@
 
 import { describe, expect, it } from 'vitest';
 
-import { Constant, Exponential, Linear } from '../src/backoff.js';
+import { Constant, Exponential, Linear } from './backoff.js';
 
 describe('Constant', () => {
   it('returns a constant duration', () => {

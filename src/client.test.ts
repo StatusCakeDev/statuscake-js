@@ -27,7 +27,6 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
 import {
   Client,
-  Configuration,
   ContactGroupsApi,
   HeartbeatApi,
   LocationsApi,
@@ -35,11 +34,10 @@ import {
   PagespeedApi,
   SslApi,
   UptimeApi,
-  VERSION,
   serializeDateTime,
-} from '../src/index.js';
-import { defaultUserAgent } from '../src/useragent.js';
-import { TestServer } from './helpers.js';
+} from './index.js';
+import { defaultUserAgent } from './useragent.js';
+import { TestServer } from './helpers.test.js';
 
 describe('Client', () => {
   let server: TestServer;

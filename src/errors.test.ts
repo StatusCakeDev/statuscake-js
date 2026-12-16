@@ -25,8 +25,8 @@
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
-import { ResponseError, validationErrors } from '../src/index.js';
-import { TestServer } from './helpers.js';
+import { ResponseError, validationErrors } from './index.js';
+import { TestServer } from './helpers.test.js';
 
 describe('validationErrors', () => {
   let server: TestServer;

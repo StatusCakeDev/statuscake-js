@@ -26,8 +26,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
-import { VERSION } from '../src/version.js';
-import { defaultUserAgent, goarch, goos, runtimeVersion } from '../src/useragent.js';
+import { VERSION } from './version.js';
+import { defaultUserAgent, goarch, goos, runtimeVersion } from './useragent.js';
 
 describe('defaultUserAgent', () => {
   it('describes the SDK, the runtime and the platform', () => {
